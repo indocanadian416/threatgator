@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ThreatGator">
+  <defs>
+    <linearGradient id="tg-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 3 56 11v19c0 15.5-10 26.5-24 31C18 56.5 8 45.5 8 30V11Z" fill="#0d1620" stroke="url(#tg-g)" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="32" cy="31" r="14" fill="none" stroke="url(#tg-g)" stroke-width="1.6" opacity=".55"/>
+  <path d="M32 13v6M32 43v6M14 31h6M44 31h6" stroke="url(#tg-g)" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+  <path d="M19 27.5h26M19 34.5h26" stroke="url(#tg-g)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M22 27.5l2.5 3.5 2.5-3.5 2.5 3.5 2.5-3.5 2.5 3.5 2.5-3.5 2.5 3.5 2.5-3.5M22 34.5l2.5-3 2.5 3 2.5-3 2.5 3 2.5-3 2.5 3 2.5-3 2.5 3" fill="none" stroke="#34d399" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="41.5" cy="22.5" r="2.2" fill="#22d3ee"/>
+</svg>
